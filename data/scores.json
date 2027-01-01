@@ -1,0 +1,358 @@
+{
+ "generated": 1798818493302,
+ "years": 3,
+ "scores": {
+  "[\"BIST\",\"USD\",\"\",false,true,[[\"PRICE\",\"LTE\",\"LOW_5Y\",10]]]": {
+   "id": "d_bist_5y_usd",
+   "name": "5 yıllık dibe yakın BIST ($)",
+   "rel": {
+    "months": 36,
+    "episodes": 5683,
+    "edge1m": -0.0031838983048775673,
+    "edge3m": 0.009861139095424019,
+    "t1m": -0.3837718673819124,
+    "t3m": 0.27700145279875577,
+    "lookahead": false,
+    "consistency": 0.5588235294117647,
+    "score": 45,
+    "label": "Zayıf"
+   },
+   "portfolios": {
+    "list": -0.07713559328287711,
+    "hold1m": 0.14936775636639266,
+    "hold3m": 0.20078000789167239,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"CHANGE\",\"GTE\",\"\",4],[\"MCAP\",\"GT\",\"\",5000000000]]]": {
+   "id": "d_bist_movers",
+   "name": "Günün yıldızları (BIST)",
+   "rel": {
+    "months": 36,
+    "episodes": 17344,
+    "edge1m": -0.004422251370294988,
+    "edge3m": -0.01341833386664007,
+    "t1m": -0.5418108966157719,
+    "t3m": -0.4179056217593212,
+    "lookahead": false,
+    "consistency": 0.5294117647058824,
+    "score": 36,
+    "label": "Zayıf"
+   },
+   "portfolios": {
+    "list": 5.96853620214236,
+    "hold1m": -0.11571374878823981,
+    "hold3m": 0.0010481666888153551,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"RSI\",\"LT\",\"\",35],[\"MCAP\",\"GT\",\"\",50000000000],[\"PRICE\",\"GT\",\"SMA200\",0]]]": {
+   "id": "d_bist_oversold_big",
+   "name": "Yükselen trendde aşırı satılmış BIST devleri",
+   "rel": {
+    "months": 34,
+    "episodes": 284,
+    "edge1m": -0.02164873137059049,
+    "edge3m": -0.035328177072277644,
+    "t1m": -1.3385371357226536,
+    "t3m": -0.6731687429193977,
+    "lookahead": false,
+    "consistency": 0.5,
+    "score": 33,
+    "label": "Zayıf"
+   },
+   "portfolios": {
+    "list": -0.9349116230280144,
+    "hold1m": -0.6322158686589321,
+    "hold3m": -0.20244587136941627,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"PE\",\"LT\",\"\",10],[\"PE\",\"GT\",\"\",0],[\"PRICE\",\"GT\",\"SMA200\",0],[\"SMA50\",\"GT\",\"SMA200\",0],[\"MCAP\",\"GT\",\"\",10000000000]]]": {
+   "id": "d_bist_trend_cheap",
+   "name": "Trendde ve ucuz (BIST)",
+   "rel": {
+    "months": 35,
+    "episodes": 798,
+    "edge1m": -0.014625186124704327,
+    "edge3m": -0.03743741149674534,
+    "t1m": -2.153378574308785,
+    "t3m": -1.7926207572790842,
+    "lookahead": false,
+    "consistency": 0.38235294117647056,
+    "score": 23,
+    "label": "Güvenilmez"
+   },
+   "portfolios": {
+    "list": -0.15939097237384925,
+    "hold1m": -0.14725761676158766,
+    "hold3m": 0.020641119887250037,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"PRICE\",\"GTE\",\"HIGH_52W\",-5],[\"MCAP\",\"GT\",\"\",20000000000]]]": {
+   "id": "d_bist_52w_high",
+   "name": "Zirveye yakın BIST hisseleri",
+   "rel": {
+    "months": 35,
+    "episodes": 2344,
+    "edge1m": 0.023842734967523035,
+    "edge3m": 0.02708027587673846,
+    "t1m": 3.4118927274207644,
+    "t3m": 1.014381649296302,
+    "lookahead": false,
+    "consistency": 0.5588235294117647,
+    "score": 83,
+    "label": "Güçlü"
+   },
+   "portfolios": {
+    "list": 4.6183711573763935,
+    "hold1m": 1.0273656297912361,
+    "hold3m": 0.11659877734581459,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"US\",\"LOCAL\",\"\",false,true,[[\"PRICE\",\"LTE\",\"LOW_52W\",25],[\"MCAP\",\"GT\",\"\",100000000000]]]": {
+   "id": "d_us_megacap_dip",
+   "name": "Düşüşteki ABD devleri",
+   "rel": {
+    "months": 36,
+    "episodes": 1220,
+    "edge1m": 0.0011836491050429836,
+    "edge3m": -0.0019125939677388719,
+    "t1m": 0.2798526686409874,
+    "t3m": -0.126656473103094,
+    "lookahead": false,
+    "consistency": 0.47058823529411764,
+    "score": 40,
+    "label": "Zayıf"
+   },
+   "portfolios": {
+    "list": 0.12422289637292128,
+    "hold1m": 0.2776073097176113,
+    "hold3m": 0.3271798700682744,
+    "bench": 0.5457976478129045
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"PE\",\"LTE\",\"PE_5Y_AVG\",-40],[\"PE\",\"GT\",\"\",0],[\"MCAP\",\"GT\",\"\",50000000000]]]": {
+   "id": "d_bist_pe_hist_cheap",
+   "name": "Tarihine göre ucuzlamış BIST devleri",
+   "rel": {
+    "months": 31,
+    "episodes": 129,
+    "edge1m": 0.006099731294009684,
+    "edge3m": 0.033221877015053386,
+    "t1m": 0.3208349036790249,
+    "t3m": 0.5754636881685388,
+    "lookahead": false,
+    "consistency": 0.6428571428571429,
+    "score": 61,
+    "label": "Orta"
+   },
+   "portfolios": {
+    "list": -0.174449872762233,
+    "hold1m": 0.48382443648425655,
+    "hold3m": -0.09059996303113615,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"US\",\"LOCAL\",\"\",false,true,[[\"PE\",\"LTE\",\"PE_5Y_AVG\",-25],[\"PE\",\"GT\",\"\",0],[\"MCAP\",\"GT\",\"\",50000000000],[\"PRICE\",\"GT\",\"SMA200\",0]]]": {
+   "id": "d_us_pe_hist_cheap",
+   "name": "Tarihine göre ucuz, trendi yukarı ABD devleri",
+   "rel": {
+    "months": 35,
+    "episodes": 384,
+    "edge1m": 0.011345478859631768,
+    "edge3m": 0.0005902923410417392,
+    "t1m": 1.3710397013769047,
+    "t3m": 0.024475191254071417,
+    "lookahead": false,
+    "consistency": 0.45454545454545453,
+    "score": 49,
+    "label": "Zayıf"
+   },
+   "portfolios": {
+    "list": 0.38115334155737846,
+    "hold1m": 0.3204493975138616,
+    "hold3m": 0.3568209540415397,
+    "bench": 0.5457976478129045
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"FWD_PE\",\"LTE\",\"PE\",-30],[\"FWD_PE\",\"GT\",\"\",0],[\"PE\",\"GT\",\"\",0],[\"PE\",\"LT\",\"\",15],[\"MCAP\",\"GT\",\"\",20000000000]]]": {
+   "id": "d_bist_fwd_growth",
+   "name": "Kârı artması beklenen ucuz BIST",
+   "rel": {
+    "months": 35,
+    "episodes": 183,
+    "edge1m": 0.027125401371649902,
+    "edge3m": 0.022568642092551314,
+    "t1m": 2.0814620626945994,
+    "t3m": 0.5251008107472172,
+    "lookahead": true,
+    "consistency": 0.48484848484848486,
+    "score": 46,
+    "label": "Zayıf"
+   },
+   "portfolios": {
+    "list": 1.1857086844023996,
+    "hold1m": 1.4496139704421434,
+    "hold3m": 1.6817132138336826,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"PB\",\"LT\",\"\",1],[\"PB\",\"GT\",\"\",0],[\"ROE\",\"GT\",\"\",10],[\"MCAP\",\"GT\",\"\",30000000000]]]": {
+   "id": "d_bist_below_book",
+   "name": "Defter değerinin altında, kârlı BIST",
+   "rel": {
+    "months": 30,
+    "episodes": 170,
+    "edge1m": 0.03403622272025764,
+    "edge3m": 0.02912491287040776,
+    "t1m": 2.3182152985006375,
+    "t3m": 0.7208231921478041,
+    "lookahead": false,
+    "consistency": 0.5714285714285714,
+    "score": 73,
+    "label": "Güçlü"
+   },
+   "portfolios": {
+    "list": 0.8739610693535245,
+    "hold1m": 1.28712989938355,
+    "hold3m": 0.8891047377924612,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"DIV_YIELD\",\"GTE\",\"\",4],[\"MCAP\",\"GT\",\"\",20000000000]]]": {
+   "id": "d_bist_dividend",
+   "name": "Yüksek temettü verimli BIST",
+   "rel": {
+    "months": 36,
+    "episodes": 295,
+    "edge1m": 0.01150018827394934,
+    "edge3m": 0.03831500556534845,
+    "t1m": 1.179477592599664,
+    "t3m": 1.096468044124551,
+    "lookahead": false,
+    "consistency": 0.5882352941176471,
+    "score": 68,
+    "label": "Orta"
+   },
+   "portfolios": {
+    "list": 0.38565638247340317,
+    "hold1m": 0.9706063384014816,
+    "hold3m": 0.8579886130192169,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"US\",\"LOCAL\",\"\",false,true,[[\"ROE\",\"GT\",\"\",15],[\"NET_MARGIN\",\"GT\",\"\",15],[\"DEBT_EQ\",\"LT\",\"\",1],[\"PE\",\"GT\",\"\",0],[\"PE\",\"LT\",\"\",35],[\"MCAP\",\"GT\",\"\",100000000000]]]": {
+   "id": "d_us_quality",
+   "name": "Kaliteli ve makul fiyatlı ABD devleri",
+   "rel": {
+    "months": 36,
+    "episodes": 205,
+    "edge1m": 0.013901580201389045,
+    "edge3m": 0.014422586784547829,
+    "t1m": 1.6934221506811051,
+    "t3m": 0.5241920990770154,
+    "lookahead": false,
+    "consistency": 0.5151515151515151,
+    "score": 61,
+    "label": "Orta"
+   },
+   "portfolios": {
+    "list": 0.48012578003704043,
+    "hold1m": 1.5087249183878906,
+    "hold3m": 0.6815108707666775,
+    "bench": 0.5457976478129045
+   }
+  },
+  "[\"US\",\"LOCAL\",\"\",false,true,[[\"RSI\",\"LT\",\"\",40],[\"PRICE\",\"GT\",\"SMA200\",0],[\"EPS_CAGR_5Y\",\"GT\",\"\",20],[\"MCAP\",\"GT\",\"\",50000000000]]]": {
+   "id": "d_us_growth_dip",
+   "name": "Büyüyen, trendde geri çekilen ABD devleri",
+   "rel": {
+    "months": 34,
+    "episodes": 509,
+    "edge1m": 0.026845267378704407,
+    "edge3m": 0.08792017634940404,
+    "t1m": 3.346533163229774,
+    "t3m": 1.4267745215734635,
+    "lookahead": false,
+    "consistency": 0.6666666666666666,
+    "score": 95,
+    "label": "Güçlü"
+   },
+   "portfolios": {
+    "list": -0.12756841154389587,
+    "hold1m": 1.065608920639853,
+    "hold3m": 1.2333568359903673,
+    "bench": 0.5457976478129045
+   }
+  },
+  "[\"BIST\",\"USD\",\"\",false,true,[[\"PRICE\",\"GTE\",\"HIGH_52W\",-5],[\"MCAP\",\"GT\",\"\",5000000000]]]": {
+   "id": "d_bist_usd_high",
+   "name": "Dolar bazında zirvesindeki BIST",
+   "rel": {
+    "months": 35,
+    "episodes": 4522,
+    "edge1m": 0.018779453026227133,
+    "edge3m": 0.032099424695934985,
+    "t1m": 2.5028204647993104,
+    "t3m": 1.1304918066244414,
+    "lookahead": false,
+    "consistency": 0.6176470588235294,
+    "score": 82,
+    "label": "Güçlü"
+   },
+   "portfolios": {
+    "list": 4.92894159598682,
+    "hold1m": 0.8716423471954455,
+    "hold3m": 0.25090058858746356,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"BIST\",\"LOCAL\",\"\",false,true,[[\"PB\",\"LT\",\"\",1.5],[\"PB\",\"GT\",\"\",0],[\"PRICE\",\"GT\",\"SMA50\",0],[\"MCAP\",\"GT\",\"\",30000000000]]]": {
+   "id": "d_bist_pb_trend",
+   "name": "Defter değerine yakın, yükselen BIST",
+   "rel": {
+    "months": 36,
+    "episodes": 1648,
+    "edge1m": 0.008030254741245454,
+    "edge3m": 0.017823898630289214,
+    "t1m": 2.151418684396425,
+    "t3m": 0.6695740374576373,
+    "lookahead": false,
+    "consistency": 0.7058823529411765,
+    "score": 82,
+    "label": "Güçlü"
+   },
+   "portfolios": {
+    "list": 0.681890563262642,
+    "hold1m": 0.5759260724860762,
+    "hold3m": 0.726838629167142,
+    "bench": 0.5427534891773529
+   }
+  },
+  "[\"US\",\"LOCAL\",\"\",false,true,[[\"PB\",\"LT\",\"\",2],[\"PB\",\"GT\",\"\",0],[\"PRICE\",\"GT\",\"SMA200\",0],[\"MCAP\",\"GT\",\"\",100000000000]]]": {
+   "id": "d_us_pb_trend",
+   "name": "Defter değerine göre makul, trendde ABD devleri",
+   "rel": {
+    "months": 35,
+    "episodes": 346,
+    "edge1m": 0.009730185647249673,
+    "edge3m": 0.030630266897732836,
+    "t1m": 1.6627723736928828,
+    "t3m": 1.5043761548885122,
+    "lookahead": false,
+    "consistency": 0.6176470588235294,
+    "score": 78,
+    "label": "Güçlü"
+   },
+   "portfolios": {
+    "list": 0.2814220002146144,
+    "hold1m": 0.6542907052301794,
+    "hold3m": 0.9681449891747191,
+    "bench": 0.5457976478129045
+   }
+  }
+ }
+}
